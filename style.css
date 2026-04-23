@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #171717;
+    color: rgb(255, 217, 0);
+    text-align: center;
+    padding: 20px;
+}
+
+.subtitulo {
+    color: #f5c400;
+    margin-top: 5px;
+}
+
+section {
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+/* GRID DOS CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+
+.card {
+    background: #f9b025;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.img {
+    width: 100%;
+    height: 300px;
+    background: #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* BOTÃO */
+button {
+    background: #ffc400;
+    color: white;
+    border: none;
+    padding: 8px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #cc0000;
+}
